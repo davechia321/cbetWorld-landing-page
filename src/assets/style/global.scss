@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  margin: unset;
+  padding: unset;
+  font-size: 15px;
+  font-family: 'MuseoModerno', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+* {
+  color: white;
+  box-sizing: border-box;
+}
+
+.default-input {
+  resize: none;
+  outline: unset;
+  background-color: unset;
+
+  &::-webkit-inner-spin-button,
+  &::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+  }
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.custom-scroll {
+  $width : 5px;
+  $radius : 50px;
+
+  $track: #212324;
+  $thumb: #696969;
+  $hThumb : #525252;
+  $aThumb : #3a3939;
+
+  &::-webkit-scrollbar {
+    width: $width;
+  }
+
+  &::-webkit-scrollbar-track {
+    border-radius: $radius;
+    background: $track;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    border-radius: $radius;
+    background: $thumb;
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    border-radius: $radius;
+    background: $hThumb;
+  }
+
+  &::-webkit-scrollbar-thumb:active {
+    border-radius: $radius;
+    background: $aThumb;
+  }
+}
+
+html {
+  @extend .custom-scroll;
+  background-color: #000069;
+}
+
+body {
+  background-image: url(../image/bg.png);
+  background-repeat: no-repeat;
+  background-size: 110vw auto;
+  background-position-x: -10vw;
+
+
+  @media screen and (max-width: 768px) {
+    background-image: unset;
+  }
+}
