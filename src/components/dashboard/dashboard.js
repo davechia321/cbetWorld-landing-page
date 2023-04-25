@@ -85,7 +85,7 @@ export const DashboardCom = ({ deviceType }) => {
                     </div>
 
                     <Countdown
-                      date={+ new Date(Date.UTC(2023, 3, 30, 23, 59, 59))}
+                      date={+ new Date(Date.UTC(2023, 4, 3, 23, 59, 59))}
                       renderer={TimeCounterRender}
                     />
 
