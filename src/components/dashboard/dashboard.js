@@ -1,3 +1,4 @@
+import Countdown from 'react-countdown';
 import ScrollAnimation from 'react-animate-on-scroll'
 
 import './dashboard.scss'
@@ -27,6 +28,7 @@ import { TwitterSvg } from '../img.config'
 import { DiscordSvg } from '../img.config'
 import { MediumSvg } from '../img.config'
 import { DocsSvg } from '../img.config'
+import { educateImg } from '../img.config'
 
 export const DashboardCom = ({ deviceType }) => {
   return (
@@ -40,36 +42,89 @@ export const DashboardCom = ({ deviceType }) => {
           />
         </div>
 
-        <div className='flex-1 flex flex-col gap-10 sm:gap-20 md:gap-30 mm:gap-50 justify-around px-10'>
-          <div className='relative flex flex-col gap-50 items-center'>
-            <div className='max-w-400 md:max-w-[30vw] flex flex-col justify-center items-center'>
-              <h1 className='text-50 md:text-[5vw] text-center font-bold xl:font-extrabold'>
-                Welcome to CBetWorld
-              </h1>
+        <div className='flex-1 flex flex-col gap-50 justify-around px-10'>
+          <div className='relative flex flex-col items-center'>
+            <div className='w-full mm:max-w-[90%] flex flex-col 2xl:grid 2xl:grid-cols-2 gap-50 items-center'>
+              <div className='flex flex-col gap-50 items-center z-20'>
+                <div className='max-w-400 md:max-w-[30vw] flex flex-col justify-center items-center'>
+                  <h1 className='text-50 md:text-[5vw] text-center font-bold xl:font-extrabold'>
+                    Welcome to CBetWorld
+                  </h1>
 
-              <div className='curve-1 h-30 w-full max-w-180 sx:max-w-200 sm:max-w-220 md:max-w-180 lg:max-w-220 xl:max-w-250' />
-            </div>
+                  <div className='curve-1 h-30 w-full max-w-180 sx:max-w-200 sm:max-w-220 md:max-w-180 lg:max-w-220 xl:max-w-250' />
+                </div>
 
-            <div className='flex flex-row justify-center'>
-              <a target='_blank'
-                href='https://docs.cbetworld.com/'
-                className='px-20 sm:px-30 md:px-20 lg:px-30 py-10 sm:py-15 lg:py-15 bg-[#D5F70A] rounded-md cursor-pointer'
-              >
-                <span className='text-black text-18 sm:text-20 md:text-18 lg:text-20 font-normal'>
-                  Explore
-                </span>
-              </a>
-            </div>
+                <div className='flex flex-row justify-center'>
+                  <a target='_blank'
+                    href='https://docs.cbetworld.com/'
+                    className='px-20 sm:px-30 md:px-20 lg:px-30 py-10 sm:py-15 lg:py-15 bg-[#D5F70A] rounded-md cursor-pointer'
+                  >
+                    <span className='text-black text-18 sm:text-20 md:text-18 lg:text-20 font-normal'>
+                      Explore
+                    </span>
+                  </a>
+                </div>
 
-            <div className='flex flex-row justify-center gap-20 items-center'>
-              <span className='text-18 sm:text-20 md:text-18 lg:text-20 font-semibold'>
-                Content
-              </span>
+                <div className='flex flex-row justify-center gap-20 items-center'>
+                  <span className='text-18 sm:text-20 md:text-18 lg:text-20 font-semibold'>
+                    Content
+                  </span>
 
-              <img alt=''
-                src={VectorImg}
-                className='max-h-18 sm:max-h-20 md:max-h-18 lg:max-h-20'
-              />
+                  <img alt=''
+                    src={VectorImg}
+                    className='max-h-18 sm:max-h-20 md:max-h-18 lg:max-h-20'
+                  />
+                </div>
+              </div>
+
+              <div className='notice-wrapper max-w-[unset] mm:max-w-[70%] 2xl:max-w-[unset] px-20 mm:px-30 py-15 mm:py-50'>
+                <div className='flex flex-col-reverse mm:grid mm:grid-cols-2 gap-20'>
+                  <div className='h-full flex flex-col gap-20 mm:justify-evenly'>
+                    <div className='h2 text-35 font-bold xl:font-extrabold'>
+                      Started presells
+                    </div>
+
+                    <Countdown
+                      date={Date.now() + 48 * 60 * 60 * 1000}
+                      renderer={TimeCounterRender}
+                    />
+
+                    <div className='text-15'>
+                      The next-generation casino platform that combines the exciting world of gaming with the revolutionary power of DeFi. Our platform offers players a fun and fair gaming experience, while providing investors with high-return opportunities in the growing DeFi ecosystem.
+                    </div>
+
+                    <div className='flex flex-row select-none'>
+                      <a href='https://discord.gg/cbetworld' target='_blank'>
+                        <span className='text-18 sm:text-20 md:text-18 lg:text-20 font-semibold underline underline-offset-4 cursor-pointer'>
+                          Join Here
+                        </span>
+                      </a>
+                    </div>
+
+                    <div className='flex flex-row flex-wrap gap-20 items-center'>
+                      <a href='https://discord.gg/cbetworld' target='_blank'>
+                        <DiscordSvg color='#29abe2' />
+                      </a>
+
+                      <a href='https://cbetworld.medium.com/cbetworld-education-season-f4e3c2af857b' target='_blank'>
+                        <MediumSvg color='#29abe2' />
+                      </a>
+
+                      <a href='https://twitter.com/cbetworld' target='_blank'>
+                        <TwitterSvg color='#29abe2' />
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className='h-full flex flex-col items-center justify-center'>
+                    <img
+                      src={educateImg}
+                      alt='education-img'
+                      className='max-w-300 w-full aspect-auto rounded-xl'
+                    />
+                  </div>
+                </div>
+              </div>
             </div>
 
             <div className='rocket-group absolute w-[27vw] left-[3vw] -top-30 hidden mm:block'>
@@ -513,3 +568,25 @@ export const DashboardCom = ({ deviceType }) => {
     </div>
   )
 }
+
+const TimeCounterRender = ({ days, hours, minutes, seconds, completed }) => {
+  let _hours = days * 24 + hours;
+
+  return (
+    <>
+      {!!completed && (
+        <span className='text-15'>
+          Completed
+        </span>
+      )}
+
+      {!completed && (
+        <span className='text-15'>
+          <span>{_hours >= 10 ? _hours : '0' + _hours}h : </span>
+          <span>{minutes >= 10 ? minutes : '0' + minutes}m : </span>
+          <span>{seconds >= 10 ? seconds : '0' + seconds}s</span>
+        </span>
+      )}
+    </>
+  )
+};

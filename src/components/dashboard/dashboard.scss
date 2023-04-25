@@ -1,3 +1,19 @@
+.notice-wrapper {
+  @apply bg-gradient-to-b from-[#2196F3] to-[#73152700];
+  border-radius: 20px;
+  // background-color: #055bcc67;
+  // background-color: #1f1f8d94;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 15px 25px, rgba(0, 0, 0, 0.05) 0px 5px 10px;
+
+  img {
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 15px 25px, rgba(0, 0, 0, 0.05) 0px 5px 10px;
+  }
+
+  .h2 {
+    // text-shadow: 2px 2px 0 #a04f00, 4px 4px 0 white;
+  }
+}
+
 .star-section-1 {
   @apply absolute w-10 h-10 bg-white;
 

@@ -19,6 +19,8 @@ import roadmapImg_ from '../assets/image/roadmap.png'
 import howtoworkImg_ from '../assets/image/hwotowork.png'
 import waveImg_ from '../assets/image/wave.png'
 
+import educateImg_ from '../assets/image/educate.png'
+
 export const LogoImg = LogoImg_
 export const VectorImg = VectorImg_
 export const rocketImg = rocketImg_
@@ -39,6 +41,8 @@ export const partnershipImg = partnershipImg_
 export const roadmapImg = roadmapImg_
 export const howtoworkImg = howtoworkImg_
 export const waveImg = waveImg_
+
+export const educateImg = educateImg_
 
 export const TwitterSvg = ({ color }) => {
   return (
