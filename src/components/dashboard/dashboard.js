@@ -80,17 +80,23 @@ export const DashboardCom = ({ deviceType }) => {
               <div className='notice-wrapper max-w-[unset] mm:max-w-[70%] 2xl:max-w-[unset] px-20 mm:px-30 py-15 mm:py-50'>
                 <div className='flex flex-col-reverse mm:grid mm:grid-cols-2 gap-20'>
                   <div className='h-full flex flex-col gap-20 mm:justify-evenly'>
-                    <div className='h2 text-35 font-bold xl:font-extrabold'>
-                      Started presells
+                    <div className='h2 text-30 font-bold xl:font-extrabold'>
+                      Education Season
                     </div>
 
                     <Countdown
-                      date={Date.now() + 48 * 60 * 60 * 1000}
+                      date={+ new Date(Date.UTC(2023, 3, 30, 23, 59, 59))}
                       renderer={TimeCounterRender}
                     />
 
                     <div className='text-15'>
-                      The next-generation casino platform that combines the exciting world of gaming with the revolutionary power of DeFi. Our platform offers players a fun and fair gaming experience, while providing investors with high-return opportunities in the growing DeFi ecosystem.
+                      <span className=''>
+                        Our goal for this season is to give community members a real insight into CBetWorld and how to monetize the platform.
+                      </span>
+
+                      <span className='pl-5'>
+                        We also aim to create better protocols through brainstorming with the community.
+                      </span>
                     </div>
 
                     <div className='flex flex-row select-none'>
@@ -575,16 +581,16 @@ const TimeCounterRender = ({ days, hours, minutes, seconds, completed }) => {
   return (
     <>
       {!!completed && (
-        <span className='text-15'>
+        <span className='text-20'>
           Completed
         </span>
       )}
 
       {!completed && (
-        <span className='text-15'>
-          <span>{_hours >= 10 ? _hours : '0' + _hours}h : </span>
-          <span>{minutes >= 10 ? minutes : '0' + minutes}m : </span>
-          <span>{seconds >= 10 ? seconds : '0' + seconds}s</span>
+        <span className='text-20'>
+          <span>{days >= 10 ? days : '0' + days}d : </span>
+          <span>{hours >= 10 ? hours : '0' + hours}h : </span>
+          <span>{minutes >= 10 ? minutes : '0' + minutes}m </span>
         </span>
       )}
     </>
