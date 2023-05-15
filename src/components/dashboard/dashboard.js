@@ -26,9 +26,8 @@ import { LogoImg } from '../img.config'
 
 import { TwitterSvg } from '../img.config'
 import { DiscordSvg } from '../img.config'
-import { MediumSvg } from '../img.config'
-import { DocsSvg } from '../img.config'
 import { educateImg } from '../img.config'
+import { DocsSvg } from '../img.config'
 
 export const DashboardCom = ({ deviceType }) => {
   return (
@@ -81,23 +80,47 @@ export const DashboardCom = ({ deviceType }) => {
                 <div className='flex flex-col-reverse mm:grid mm:grid-cols-2 gap-20'>
                   <div className='h-full flex flex-col gap-20 mm:justify-evenly'>
                     <div className='h2 text-30 font-bold xl:font-extrabold'>
-                      Education Season
+                      BetaTest Season
                     </div>
 
                     <Countdown
-                      date={+ new Date(Date.UTC(2023, 4, 3, 23, 59, 59))}
+                      date={+ new Date(Date.UTC(2023, 4, 18, 23, 59, 59))}
                       renderer={TimeCounterRender}
                     />
 
                     <div className='text-15'>
                       <span className=''>
-                        Our goal for this season is to give community members a real insight into CBetWorld and how to monetize the platform.
+                        Discover a world of possibilities as you navigate through the site's innovative features and cutting-edge technology.
                       </span>
 
                       <span className='pl-5'>
-                        We also aim to create better protocols through brainstorming with the community.
+                        Curious about CBET, this beta test version offers you a sneak peek into the future of this exciting field.
                       </span>
                     </div>
+
+                    {/* <div className='flex flex-col'>
+                      <span className='font-semibold text-15'>
+                        Welcome to CBET World Beta Test!
+                      </span> */}
+
+                    {/* <div className='text-15'>
+                      <span className='pl-5'>
+                        Discover a world of possibilities as you navigate through the site's innovative features and cutting-edge technology. Engage in interactive discussions, share insights, and connect with like-minded individuals passionate about the world of CBET. Whether you're an industry professional, a student, or simply curious about CBET, this beta test version offers you a sneak peek into the future of this exciting field.
+                      </span>
+
+                      <span className='pl-5'>
+                        We kindly request your active participation and feedback on the beta version of CBET World. Share your thoughts, suggestions, and any errors you come across by May 18, 2023, to ensure we can make necessary improvements before the official launch. Together, let's shape CBET World into a vibrant community and a reliable resource for CBET enthusiasts worldwide.
+                      </span>
+
+                      <span className='pl-5'>
+                        Thank you for joining us on this exciting journey! We look forward to hearing your feedback and making CBET World the best it can be.
+                      </span>
+                    </div> */}
+
+                    {/* <span className='font-semibold text-15'>
+                        The CBET World Team
+                      </span>
+                    </div> */}
 
                     <div className='flex flex-row select-none'>
                       <a href='https://discord.gg/cbetworld' target='_blank'>
@@ -110,10 +133,6 @@ export const DashboardCom = ({ deviceType }) => {
                     <div className='flex flex-row flex-wrap gap-20 items-center'>
                       <a href='https://discord.gg/cbetworld' target='_blank'>
                         <DiscordSvg color='#29abe2' />
-                      </a>
-
-                      <a href='https://cbetworld.medium.com/cbetworld-education-season-f4e3c2af857b' target='_blank'>
-                        <MediumSvg color='#29abe2' />
                       </a>
 
                       <a href='https://twitter.com/cbetworld' target='_blank'>
@@ -561,17 +580,13 @@ export const DashboardCom = ({ deviceType }) => {
               <DiscordSvg color='#29abe2' />
             </a>
 
-            <a href='https://cbetworld.medium.com' target='_blank'>
-              <MediumSvg color='#29abe2' />
-            </a>
-
             <a href='https://docs.cbetworld.com' target='_blank'>
               <DocsSvg color='#29abe2' />
             </a>
           </ScrollAnimation>
         </div>
       </div>
-    </div>
+    </div >
   )
 }
 
